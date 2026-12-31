@@ -1,5 +1,7 @@
 # Iconic
 
+> This is a fork of [gfxholo/iconic](https://github.com/gfxholo/iconic) by Holo, with its own changes and plugin id `sb-iconic`. Install it with [BRAT](https://github.com/TfTHacker/obsidian42-brat) from `scottbilas/obsidian-iconic`, and report problems in [this fork's issues](https://github.com/scottbilas/obsidian-iconic/issues).
+
 A plugin for iconophiles, designed to blend seamlessly with vanilla Obsidian.
 
 Click almost any icon on a tab, sidebar, ribbon, or the title bar to swap in one of the 1,700+ [Lucide icons](https://lucide.dev/) included in the app, or one of the 1,900+ [emojis](https://www.unicode.org/emoji/charts/full-emoji-list.html) that your device supports.
@@ -98,4 +100,4 @@ Sort of, just expect a few visual bugs! They currently do some fighting over con
 This plugin is released under an [MIT No Attribution](https://choosealicense.com/licenses/mit-0/) license, which means you're free to modify and republish its source code without crediting the authors of this repository. It also protects those authors from liability for accidental damages, so I recommend using a similar license if you republish this code.
 
 > [!IMPORTANT]
-> This license does **not** cover the [`/res`](https://github.com/gfxholo/iconic/tree/main/res) folder, which contains copyrighted text licensed by Lucide Icons and Unicode, Inc. These licenses require attribution. See [`LICENSES-THIRD-PARTY`](https://github.com/gfxholo/iconic/blob/main/LICENSES-THIRD-PARTY.md) for details.
+> This license does **not** cover the [`/res`](https://github.com/scottbilas/obsidian-iconic/tree/main/res) folder, which contains copyrighted text licensed by Lucide Icons and Unicode, Inc. These licenses require attribution. See [`LICENSES-THIRD-PARTY`](https://github.com/scottbilas/obsidian-iconic/blob/main/LICENSES-THIRD-PARTY.md) for details.
